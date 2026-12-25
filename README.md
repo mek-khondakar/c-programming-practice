@@ -4,6 +4,12 @@ A structured collection of 12 original C17 practice examples, tested with GCC, p
 
 **[Open live demo](https://mek-khondakar.github.io/c-programming-practice/)** · [GitHub profile](https://github.com/mek-khondakar)
 
+## Desktop preview
+
+![Desktop preview of C Workshop — C Programming Practice](docs/desktop-preview.jpg)
+
+Captured from the live GitHub Pages deployment in a 1348 × 926 desktop browser.
+
 ## Features
 
 - Basics, arithmetic and conditionals
