@@ -1,0 +1,62 @@
+[
+  {
+    "file": "01_hello.c",
+    "input": "",
+    "expected": "Hello, C!\n"
+  },
+  {
+    "file": "02_arithmetic.c",
+    "input": "7 3\n",
+    "expected": "Sum: 10\nDifference: 4\nProduct: 21\n"
+  },
+  {
+    "file": "03_even_odd.c",
+    "input": "17\n",
+    "expected": "Odd\n"
+  },
+  {
+    "file": "04_largest.c",
+    "input": "12 7 30\n",
+    "expected": "Largest: 30\n"
+  },
+  {
+    "file": "05_factorial.c",
+    "input": "5\n",
+    "expected": "120\n"
+  },
+  {
+    "file": "06_prime.c",
+    "input": "29\n",
+    "expected": "Prime\n"
+  },
+  {
+    "file": "07_array_average.c",
+    "input": "5\n12 15 20 18 10\n",
+    "expected": "Average: 15.00\n"
+  },
+  {
+    "file": "08_linear_search.c",
+    "input": "5\n4 7 1 8 7\n7\n",
+    "expected": "Index: 1\n"
+  },
+  {
+    "file": "09_string_reverse.c",
+    "input": "hello\n",
+    "expected": "olleh\n"
+  },
+  {
+    "file": "10_gcd.c",
+    "input": "48 18\n",
+    "expected": "GCD: 6\n"
+  },
+  {
+    "file": "11_swap.c",
+    "input": "10 20\n",
+    "expected": "20 10\n"
+  },
+  {
+    "file": "12_struct.c",
+    "input": "Rafi 102 3.5\n",
+    "expected": "Rafi | 102 | 3.50\n"
+  }
+]
